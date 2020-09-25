@@ -20,6 +20,11 @@ I wish to have the ability to add text
 ```
 ```
 As user
+I want to express my opinion
+I wish to write comments under the photos
+```
+```
+As user
 I want to have my own personal space on the page
 I can sign up
 ```
