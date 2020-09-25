@@ -30,7 +30,7 @@ I can sign up
 ```
 ```
 As user
-I want fly in the clouds
+I want to fly in the clouds
 I can log-in/out
 ```
 ```
